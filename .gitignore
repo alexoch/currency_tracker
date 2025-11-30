@@ -1,0 +1,40 @@
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# Log files
+*.log
+currency_tracker.log
+
+# IDE and Editor files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+Thumbs.db
+
+# OS files
+.DS_Store
+Thumbs.db
+.windows-terminal-settings.json
+
+# Composer
+vendor/
+composer.lock
+
+# PHP
+.php_cs.cache
+*.php~
+
+# Claude Code settings
+.claude/settings.local.json
+
+# Daily data files (if you want to exclude historical data)
+# *.json
+
+# Temporary files
+tmp/
+temp/
